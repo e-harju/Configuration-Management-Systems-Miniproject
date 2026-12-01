@@ -52,16 +52,6 @@ micro ansible.cfg
 
 <img width="725" height="92" alt="image" src="https://github.com/user-attachments/assets/43e5aead-a178-4ab4-bb13-2493c1729f33" />
 
-### In the second phase we automated signing into a sudo account over SSH.
-
-```linux
-ssh-keygen
-
-ssh-copy-id localhost
-```
-
-<img width="721" height="225" alt="image" src="https://github.com/user-attachments/assets/7dfa703b-efa0-4612-aac4-98d0d23d8a12" />
-
 - Everything so far works.
 
 <img width="565" height="57" alt="image" src="https://github.com/user-attachments/assets/f6eb83cb-add8-4e1b-9c68-290292f32866" />
