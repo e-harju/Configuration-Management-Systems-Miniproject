@@ -116,7 +116,15 @@ micro apache/tasks/main.yml
 
 - Wrote the YAML file and added some basic HTML code to make a website to demonstrate that it works
 
-<img width="345" height="410" alt="image" src="https://github.com/user-attachments/assets/b1ebdef0-72a5-4ace-878f-b74a6932655c" />
+<img width="390" height="501" alt="image" src="https://github.com/user-attachments/assets/d816f523-c641-4706-9f7b-cd10bf253e9a" />
+
+- Worked all three times
+
+<img width="1905" height="796" alt="image" src="https://github.com/user-attachments/assets/f3ab47d8-c895-4a14-8b66-6af4bf234ecb" />
+
+<img width="1200" height="817" alt="image" src="https://github.com/user-attachments/assets/c2b36620-92dd-4d1b-a944-fac9d2e930ba" />
+
+<img width="1902" height="827" alt="image" src="https://github.com/user-attachments/assets/a9e64901-0b8b-49fc-b4f8-c8e40bc518cd" />
 
 ## Sources
 
