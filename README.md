@@ -66,18 +66,22 @@ micro roles/project/tasks/main.yml
 
 ### In the third phase we automated security with Ansible
 
-- Created option to login without sudo password.
+- Created option to login without sudo password
 
 <img width="722" height="346" alt="image" src="https://github.com/user-attachments/assets/dcb7d348-7729-4533-b98b-dc48af2c8d25" />
 
 <img width="1167" height="427" alt="image" src="https://github.com/user-attachments/assets/3bf723e6-2372-4248-8492-9387509fff75" />
 
-- Automated ufw
+- Automated creation and enabling ufw, allowing SSH and HTTP traffic
+
+- Created the directory for ufw
 
 ```linux
-mkdir -p roles/ufw/tasks
+cd ansible/roles/
 
-micro roles/ufw/tasks/main.yml
+mkdir -p ufw/tasks
+
+micro ufw/tasks/main.yml
 ```
 
 - Wrote this to main.yml
@@ -96,10 +100,14 @@ micro roles/ufw/tasks/main.yml
 
 ### In the fourth phase we added Apache2 webserver
 
-```linux
-mkdir -p roles/apache/tasks
+- Created the Apache directory
 
-micro roles/apache/tasks/main.yml
+```linux
+cd ansible/roles/
+
+mkdir -p apache/tasks/
+
+micro apache/tasks/main.yml
 ```
 
 ## Sources
