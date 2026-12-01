@@ -4,9 +4,11 @@ This is the repository for our miniproject on the configuration management syste
 
 By Elias Harju and Vesa Myllylä
 
-## The Project
+## Project
 
 - The idea of our project is to create a simple webserver with some security features, all automated with Ansible.
+
+- The Project is done on a local machine over localhost ssh.
 
 <img width="591" height="826" alt="image" src="https://github.com/user-attachments/assets/8f2246c1-8490-44d9-b582-8da419e01743" />
 
