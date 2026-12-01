@@ -110,6 +110,10 @@ mkdir -p apache/tasks/
 micro apache/tasks/main.yml
 ```
 
+- Added another role to site.yml
+
+
+
 ## Sources
 
 e-harju. https://github.com/e-harju/Configuration-Management-Systems
