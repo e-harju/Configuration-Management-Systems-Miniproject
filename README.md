@@ -83,6 +83,13 @@ mkdir -p roles/ufw/tasks
 micro roles/ufw/tasks/main.yml
 ```
 
+- Wrote this to main.yml
+
+<img width="283" height="441" alt="image" src="https://github.com/user-attachments/assets/7344910a-a65a-4bbc-a845-411743e1146a" />
+
+- Added this to site.yml
+
+<img width="708" height="157" alt="image" src="https://github.com/user-attachments/assets/e60f5e5e-80f3-4db0-a168-0bcfc46ab39e" />
 
 
 ### In the fourth phase we added some extra functionalities if there was time.
