@@ -28,6 +28,8 @@ cd ansible/
 micro hosts.ini
 ```
 
+- Added localhost and added variables to remove python warnings.
+
 <img width="715" height="451" alt="image" src="https://github.com/user-attachments/assets/9055affb-a98f-4c1c-b877-756733269a3d" />
 
 - Added ansible.cfg.
