@@ -64,14 +64,16 @@ mkdir -p roles/project/tasks
 micro roles/project/tasks/main.yml
 ```
 
-<img width="722" height="346" alt="image" src="https://github.com/user-attachments/assets/dcb7d348-7729-4533-b98b-dc48af2c8d25" />
+
 
 
 ### In the third phase we automated security with Ansible.
 
-```yaml
+- Created option to login without sudo password.
 
-```
+<img width="722" height="346" alt="image" src="https://github.com/user-attachments/assets/dcb7d348-7729-4533-b98b-dc48af2c8d25" />
+
+<img width="1167" height="427" alt="image" src="https://github.com/user-attachments/assets/3bf723e6-2372-4248-8492-9387509fff75" />
 
 ### In the fourth phase we added some extra functionalities if there was time.
 
