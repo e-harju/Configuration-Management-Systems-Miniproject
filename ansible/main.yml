@@ -7,7 +7,7 @@
     groups: ["sudoless", "sudo", "adm"]
 - authorized_key:
     user: "project"
-    key: {your key here}
+    key: #your key here
 - copy:
     dest: "/etc/sudoers.d/sudoless"
     content: "%sudoless ALL = (ALL) NOPASSWD: ALL\n"
