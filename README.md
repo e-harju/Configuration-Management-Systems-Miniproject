@@ -77,6 +77,12 @@ micro roles/project/tasks/main.yml
 
 - Automated ufw
 
+```linux
+mkdir -p roles/ufw/tasks
+
+micro roles/ufw/tasks/main.yml
+```
+
 
 
 ### In the fourth phase we added some extra functionalities if there was time.
