@@ -68,7 +68,7 @@ micro roles/project/tasks/main.yml
 
 - Created option to login without sudo password
 
-<img width="722" height="346" alt="image" src="https://github.com/user-attachments/assets/dcb7d348-7729-4533-b98b-dc48af2c8d25" />
+<img width="746" height="332" alt="image" src="https://github.com/user-attachments/assets/a6acfe99-8d7f-474e-8309-748b86d56444" />
 
 <img width="1167" height="427" alt="image" src="https://github.com/user-attachments/assets/3bf723e6-2372-4248-8492-9387509fff75" />
 
