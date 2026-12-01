@@ -1,1 +1,26 @@
-
+- name: Install Apache2
+  apt:
+    name: apache2
+    state: present
+    update_cache: yes
+- name: Start and enable Apache2
+  service:
+    name: apache2
+    state: started
+    enabled: yes
+- name: Simple website
+  copy:
+    content: |
+      <html>
+      <head>
+        <title>It works</title>
+      </head>
+      <body>
+        <h1>It works</h1>
+        <p>Hello world</p>
+      </body>
+      </html>
+    dest: /var/www/html/index.html
+    owner: root
+    group: root
+    mode: "0644"
