@@ -30,6 +30,16 @@ micro hosts.ini
 
 <img width="715" height="451" alt="image" src="https://github.com/user-attachments/assets/9055affb-a98f-4c1c-b877-756733269a3d" />
 
+- Added ansible.cfg.
+
+```linux
+micro ansible.cfg
+```
+
+- Added the following into the file for convenience so we didn't have to type "-i hosts.ini" everytime.
+
+
+
 - In the second phase we automated signing into a sudo account over SSH.
 
 ```linux
