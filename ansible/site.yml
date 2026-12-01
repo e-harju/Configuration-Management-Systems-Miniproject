@@ -1,4 +1,4 @@
-- hosts: localhost
+- hosts: project@localhost
   become: true
   roles:
     - project
