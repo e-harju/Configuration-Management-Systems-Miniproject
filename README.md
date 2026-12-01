@@ -56,7 +56,16 @@ micro ansible.cfg
 
 <img width="565" height="57" alt="image" src="https://github.com/user-attachments/assets/f6eb83cb-add8-4e1b-9c68-290292f32866" />
 
-- Creating a role
+- Created a role
+
+```linux
+mkdir -p roles/project/tasks
+
+micro roles/project/tasks/main.yml
+```
+
+<img width="722" height="346" alt="image" src="https://github.com/user-attachments/assets/dcb7d348-7729-4533-b98b-dc48af2c8d25" />
+
 
 ### In the third phase we automated security with Ansible.
 
