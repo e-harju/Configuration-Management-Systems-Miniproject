@@ -16,6 +16,7 @@ By Elias Harju and Vesa Myllylä
 
 ```linux
 sudo apt-get update
+
 sudo apt-get install ansible
 ```
 
