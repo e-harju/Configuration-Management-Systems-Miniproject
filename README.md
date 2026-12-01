@@ -15,7 +15,6 @@ By Elias Harju and Vesa Myllylä
 - In the first phase we downloaded a fresh Debian virtual machine and later Ansible on the machine.
 
 ```linux
-
 sudo apt-get update
 
 sudo apt-get install ansible
