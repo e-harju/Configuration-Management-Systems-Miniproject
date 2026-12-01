@@ -35,8 +35,9 @@ micro hosts.ini
 ssh-keygen
 
 ssh-copy-id localhost
-
 ```
+
+<img width="721" height="225" alt="image" src="https://github.com/user-attachments/assets/7dfa703b-efa0-4612-aac4-98d0d23d8a12" />
 
 - In the third phase we automated security with Ansible.
 
