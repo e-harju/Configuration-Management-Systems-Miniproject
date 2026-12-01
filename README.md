@@ -12,7 +12,17 @@ By Elias Harju and Vesa Myllylä
 
 <img width="591" height="826" alt="image" src="https://github.com/user-attachments/assets/8f2246c1-8490-44d9-b582-8da419e01743" />
 
-- In the first phase we downloaded a fresh Debian virtual machine and later Ansible on the machine.
+### In the first phase we automated signing into a sudo account over SSH.
+
+```linux
+ssh-keygen
+
+ssh-copy-id localhost
+```
+
+<img width="721" height="225" alt="image" src="https://github.com/user-attachments/assets/7dfa703b-efa0-4612-aac4-98d0d23d8a12" />
+
+### In the second phase we downloaded a fresh Debian virtual machine and later Ansible on the machine.
 
 ```linux
 sudo apt-get update
@@ -42,7 +52,7 @@ micro ansible.cfg
 
 <img width="725" height="92" alt="image" src="https://github.com/user-attachments/assets/43e5aead-a178-4ab4-bb13-2493c1729f33" />
 
-- In the second phase we automated signing into a sudo account over SSH.
+### In the second phase we automated signing into a sudo account over SSH.
 
 ```linux
 ssh-keygen
@@ -56,13 +66,15 @@ ssh-copy-id localhost
 
 <img width="565" height="57" alt="image" src="https://github.com/user-attachments/assets/f6eb83cb-add8-4e1b-9c68-290292f32866" />
 
-- In the third phase we automated security with Ansible.
+- Creating a role
+
+### In the third phase we automated security with Ansible.
 
 ```yaml
 
 ```
 
-- In the fourth phase we added some extra functionalities if there was time.
+### In the fourth phase we added some extra functionalities if there was time.
 
 ```yaml
 
