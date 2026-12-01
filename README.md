@@ -42,7 +42,7 @@ micro hosts.ini
 
 <img width="715" height="451" alt="image" src="https://github.com/user-attachments/assets/9055affb-a98f-4c1c-b877-756733269a3d" />
 
-- Added ansible.cfg.
+- Added ansible.cfg
 
 ```linux
 micro ansible.cfg
@@ -63,9 +63,6 @@ mkdir -p roles/project/tasks
 
 micro roles/project/tasks/main.yml
 ```
-
-
-
 
 ### In the third phase we automated security with Ansible
 
@@ -98,6 +95,7 @@ micro roles/ufw/tasks/main.yml
 <img width="1917" height="656" alt="image" src="https://github.com/user-attachments/assets/f3099e1b-876b-4e9d-99d4-482745d11b94" />
 
 ### In the fourth phase we added Apache2 webserver
+
 
 
 ## Sources
