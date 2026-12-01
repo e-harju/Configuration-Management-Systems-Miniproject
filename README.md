@@ -96,7 +96,11 @@ micro roles/ufw/tasks/main.yml
 
 ### In the fourth phase we added Apache2 webserver
 
+```linux
+mkdir -p roles/apache/tasks
 
+micro roles/apache/tasks/main.yml
+```
 
 ## Sources
 
