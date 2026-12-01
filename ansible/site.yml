@@ -1,5 +1,5 @@
 - hosts: localhost
   become: true
   roles:
-    - sudoless
-    - firewall
+    - project
+    - ufw
