@@ -10,5 +10,8 @@ The idea of our project is to create a simple webserver with some security featu
 
 In the first phase we downloaded a fresh Debian virtual machine and downloading Ansible on the machine.
 
-In the next phase we use Ansible to automate signing into a sudo account over SSH.
+In the second phase we use Ansible to automate signing into a sudo account over SSH.
 
+In the third phase we automate security with Ansible.
+
+In the fourth phase we add some extra stuff if there is time.
