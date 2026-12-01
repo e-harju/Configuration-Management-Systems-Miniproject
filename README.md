@@ -114,6 +114,10 @@ micro apache/tasks/main.yml
 
 <img width="157" height="117" alt="image" src="https://github.com/user-attachments/assets/8c634d97-73e8-4eeb-97a9-58bd8e2dff23" />
 
+- Wrote the YAML file and added some basic HTML code to make a website to demonstrate that it works
+
+<img width="345" height="410" alt="image" src="https://github.com/user-attachments/assets/b1ebdef0-72a5-4ace-878f-b74a6932655c" />
+
 ## Sources
 
 e-harju. https://github.com/e-harju/Configuration-Management-Systems
