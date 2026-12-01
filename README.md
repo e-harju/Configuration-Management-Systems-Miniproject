@@ -18,6 +18,17 @@ By Elias Harju and Vesa Myllylä
 sudo apt-get update
 
 sudo apt-get install ansible
+
+cd
+
+mkdir ansible/
+
+cd ansible/
+
+micro hosts.ini
+
+
+
 ```
 
 - In the second phase we used Ansible to automate signing into a sudo account over SSH.
