@@ -112,7 +112,7 @@ micro apache/tasks/main.yml
 
 - Added another role to site.yml
 
-
+<img width="157" height="117" alt="image" src="https://github.com/user-attachments/assets/8c634d97-73e8-4eeb-97a9-58bd8e2dff23" />
 
 ## Sources
 
