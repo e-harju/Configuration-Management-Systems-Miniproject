@@ -91,6 +91,11 @@ micro roles/ufw/tasks/main.yml
 
 <img width="708" height="157" alt="image" src="https://github.com/user-attachments/assets/e60f5e5e-80f3-4db0-a168-0bcfc46ab39e" />
 
+- It worked twice
+
+<img width="1917" height="650" alt="image" src="https://github.com/user-attachments/assets/b43df822-69ad-4952-a8bb-0c5effb63493" />
+
+<img width="1917" height="656" alt="image" src="https://github.com/user-attachments/assets/f3099e1b-876b-4e9d-99d4-482745d11b94" />
 
 ### In the fourth phase we added some extra functionalities if there was time.
 
