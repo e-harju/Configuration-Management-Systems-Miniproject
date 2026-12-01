@@ -2,7 +2,7 @@
 
 This is the repository for our miniproject on the configuration management systems course.
 
-By Elias Harju and 
+By Elias Harju and Vesa Myllylä
 
 ## The Project
 
