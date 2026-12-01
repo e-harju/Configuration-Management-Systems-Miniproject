@@ -1,18 +1,18 @@
 # Configuration-Management-Systems-Miniproject
 
-This is the repository for our miniproject on the configuration management systems course.
+This is the repository for our miniproject on the configuration management systems course
 
 By Elias Harju and Vesa Myllylä
 
 ## Project
 
-- The idea of our project is to create a simple webserver with some security features, all automated with Ansible.
+- The idea of our project is to create a simple webserver with some security features, all automated with Ansible
 
-- The Project is done on a local machine over localhost ssh.
+- The Project is done on a local machine over localhost ssh
 
 <img width="591" height="826" alt="image" src="https://github.com/user-attachments/assets/8f2246c1-8490-44d9-b582-8da419e01743" />
 
-### In the first phase we automated signing into a sudo account over SSH.
+### In the first phase we automated signing into a sudo account over SSH
 
 ```linux
 ssh-keygen
@@ -22,7 +22,7 @@ ssh-copy-id localhost
 
 <img width="721" height="225" alt="image" src="https://github.com/user-attachments/assets/7dfa703b-efa0-4612-aac4-98d0d23d8a12" />
 
-### In the second phase we downloaded a fresh Debian virtual machine and later Ansible on the machine.
+### In the second phase we downloaded a fresh Debian virtual machine and later Ansible on the machine
 
 ```linux
 sudo apt-get update
@@ -38,7 +38,7 @@ cd ansible/
 micro hosts.ini
 ```
 
-- Added localhost and added variables to remove python warnings.
+- Added localhost and added variables to remove python warnings
 
 <img width="715" height="451" alt="image" src="https://github.com/user-attachments/assets/9055affb-a98f-4c1c-b877-756733269a3d" />
 
@@ -48,11 +48,11 @@ micro hosts.ini
 micro ansible.cfg
 ```
 
-- Added the following into the file for convenience so we didn't have to type "-i hosts.ini" everytime.
+- Added the following into the file for convenience so we didn't have to type "-i hosts.ini" everytime
 
 <img width="725" height="92" alt="image" src="https://github.com/user-attachments/assets/43e5aead-a178-4ab4-bb13-2493c1729f33" />
 
-- Everything so far works.
+- Everything so far works
 
 <img width="565" height="57" alt="image" src="https://github.com/user-attachments/assets/f6eb83cb-add8-4e1b-9c68-290292f32866" />
 
@@ -67,7 +67,7 @@ micro roles/project/tasks/main.yml
 
 
 
-### In the third phase we automated security with Ansible.
+### In the third phase we automated security with Ansible
 
 - Created option to login without sudo password.
 
@@ -97,7 +97,7 @@ micro roles/ufw/tasks/main.yml
 
 <img width="1917" height="656" alt="image" src="https://github.com/user-attachments/assets/f3099e1b-876b-4e9d-99d4-482745d11b94" />
 
-### In the fourth phase we added some extra functionalities if there was time.
+### In the fourth phase we added Apache2 webserver
 
 
 ## Sources
