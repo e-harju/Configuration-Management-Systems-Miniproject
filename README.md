@@ -78,3 +78,11 @@ micro roles/project/tasks/main.yml
 ```yaml
 
 ```
+
+## Sources
+
+e-harju. https://github.com/e-harju/Configuration-Management-Systems
+
+Tero Karvinen. https://terokarvinen.com/apache-ansible/
+
+Tero Karvinen. https://terokarvinen.com/passwordless-sudo-with-ansible/
