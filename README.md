@@ -75,11 +75,12 @@ micro roles/project/tasks/main.yml
 
 <img width="1167" height="427" alt="image" src="https://github.com/user-attachments/assets/3bf723e6-2372-4248-8492-9387509fff75" />
 
+- Automated ufw
+
+
+
 ### In the fourth phase we added some extra functionalities if there was time.
 
-```yaml
-
-```
 
 ## Sources
 
