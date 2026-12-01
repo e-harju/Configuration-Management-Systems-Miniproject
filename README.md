@@ -8,6 +8,8 @@ By Elias Harju and
 
 - The idea of our project is to create a simple webserver with some security features, all automated with Ansible.
 
+<img width="591" height="826" alt="image" src="https://github.com/user-attachments/assets/8f2246c1-8490-44d9-b582-8da419e01743" />
+
 - In the first phase we downloaded a fresh Debian virtual machine and later Ansible on the machine.
 
 - In the second phase we used Ansible to automate signing into a sudo account over SSH.
