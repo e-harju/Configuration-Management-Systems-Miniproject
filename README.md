@@ -14,4 +14,4 @@ By Elias Harju and
 
 - In the third phase we automated security with Ansible.
 
-- In the fourth phase we added some extra stuff if there was time.
+- In the fourth phase we added some extra functionalities if there was time.
