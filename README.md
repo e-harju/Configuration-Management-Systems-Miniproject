@@ -40,7 +40,7 @@ micro ansible.cfg
 
 - Added the following into the file for convenience so we didn't have to type "-i hosts.ini" everytime.
 
-
+<img width="725" height="92" alt="image" src="https://github.com/user-attachments/assets/43e5aead-a178-4ab4-bb13-2493c1729f33" />
 
 - In the second phase we automated signing into a sudo account over SSH.
 
