@@ -15,6 +15,7 @@ By Elias Harju and Vesa Myllylä
 - In the first phase we downloaded a fresh Debian virtual machine and later Ansible on the machine.
 
 ```linux
+
 sudo apt-get update
 
 sudo apt-get install ansible
@@ -26,14 +27,14 @@ mkdir ansible/
 cd ansible/
 
 micro hosts.ini
-
-
-
 ```
 
-- In the second phase we used Ansible to automate signing into a sudo account over SSH.
+- In the second phase we automated signing into a sudo account over SSH.
 
-```yaml
+```linux
+ssh-keygen
+
+ssh-copy-id localhost
 
 ```
 
