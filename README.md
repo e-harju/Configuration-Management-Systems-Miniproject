@@ -16,6 +16,18 @@ By Elias Harju and Vesa Myllylä
 
 - In the second phase we used Ansible to automate signing into a sudo account over SSH.
 
+```yaml
+
+```
+
 - In the third phase we automated security with Ansible.
 
+```yaml
+
+```
+
 - In the fourth phase we added some extra functionalities if there was time.
+
+```yaml
+
+```
